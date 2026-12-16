@@ -4,7 +4,7 @@
 #
 # Exposes 1 tool: read_document. FastMCP stdio bridged by mcp-proxy —
 # same shape as the other cerase-* MCP images.
-FROM python:3.13.9-slim@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86 AS runtime
+FROM mirror.gcr.io/library/python:3.13.9-slim@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86 AS runtime
 
 # Some markitdown converters shell out to system tooling for legacy
 # formats; ffmpeg/ca-certs keep the common paths working.
