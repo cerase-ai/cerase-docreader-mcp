@@ -9,6 +9,7 @@
   "install": {
     "image": "ghcr.io/cerase-ai/cerase-docreader-mcp:latest"
   },
+  "hosts": ["*"],
   "auth": {
     "kind": "none",
     "credential_scope": "tenant"
